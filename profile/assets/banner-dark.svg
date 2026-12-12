@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" role="img" aria-label="lazywolf-labs AI Agent Engineering Lab">
+  <title>lazywolf-labs — AI Agent Engineering Lab</title>
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; }
+      .brand { font-size: 22px; fill: #e6edf3; font-weight: 700; letter-spacing: -0.3px; }
+      .slash { font-size: 22px; fill: #3fb950; font-weight: 700; }
+      .sub { font-size: 13px; fill: #8b949e; font-weight: 400; }
+      .tag { font-size: 11px; fill: #58a6ff; font-weight: 600; }
+      .meta { font-size: 11px; fill: #6e7681; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="126" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Minimalist Geometric Wolf Emblem (matches org avatar) -->
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="76" height="76" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <g transform="translate(14, 12) scale(0.48)">
+      <!-- Left & Right Ears -->
+      <polygon points="16,42 22,4 44,26 36,34 25,22 22,40" fill="#f0f6fc" />
+      <polygon points="84,42 78,4 56,26 64,34 75,22 78,40" fill="#f0f6fc" />
+      <!-- Cheeks / Chevron Brow -->
+      <polygon points="8,54 34,32 50,46 66,32 92,54 74,76 68,69 80,54 66,42 50,56 34,42 20,54 32,69 26,76" fill="#f0f6fc" />
+      <!-- Snout / Chin -->
+      <polygon points="34,68 42,68 45,86 50,92 55,86 58,68 66,68 62,90 50,104 38,90" fill="#f0f6fc" />
+      <!-- Terminal Emerald Eyes -->
+      <polygon points="30,54 44,60 40,65 32,61" fill="#3fb950" />
+      <polygon points="70,54 56,60 60,65 68,61" fill="#3fb950" />
+    </g>
+  </g>
+
+  <!-- Lab Title & Subtitle -->
+  <text x="122" y="56" class="mono"><tspan class="slash">&gt;_ </tspan><tspan class="brand">lazywolf-labs</tspan></text>
+  <text x="122" y="80" class="mono sub">AI Agent Engineering Lab · Multi-Agent Harnesses · MCP &amp; Developer Tooling</text>
+  <text x="122" y="102" class="mono meta">maintained by <tspan class="tag">@harrychan52</tspan>  ·  open-source experiments &amp; production agent runtimes</text>
+
+  <!-- Right-side subtle status indicator -->
+  <circle cx="748" cy="30" r="3.5" fill="#3fb950" />
+  <text x="758" y="34" class="mono meta">active</text>
+</svg>
